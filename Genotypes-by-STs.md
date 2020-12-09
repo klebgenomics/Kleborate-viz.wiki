@@ -1,0 +1,3 @@
+This tab shows a bar plot of counts for sequence types (STs) coloured by virulence and resistance genotypes. You can select the genotype to be displayed from the **Annotation variable** dropdown box, and control the number of STs that are displayed using the **Number of STs** slider.
+
+Below the bar plot is a heatmap showing resistance scores vs virulence scores. Each circle represents a different score combination, coloured by the number of genomes (darker colours = more genomes). You can **select a circle to subset the genomes** that are displayed in the bar plot above.
