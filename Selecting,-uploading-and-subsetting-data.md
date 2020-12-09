@@ -11,3 +11,5 @@ You can use the **control panel** on the left to select subsets of genomes to be
 * **Select species**: Use the radio buttons to select and deselect species of interest.
 * **Resistance scores**: Use the slider to select and deselect genomes based on their Kleborate [resistance score](https://github.com/katholt/Kleborate/wiki/Scores-and-counts#resistance-score).
 * **Virulence scores**: Use the slider to select and deselect genomes based on their Kleborate [virulence score](https://github.com/katholt/Kleborate/wiki/Scores-and-counts#virulence-score). 
+
+In addition to these global subsetting options, some plots have other options that can be accessed within the plot tab e.g. see 'Genotypes by STs'
