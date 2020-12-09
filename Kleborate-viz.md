@@ -1,3 +1,5 @@
+<p align="center"><img src="https://github.com/kelwyres/Kleborate-viz/blob/master/www/logo.png" alt="Kleborate-viz" width="400"></p>
+
 Kleborate-viz is a web app to visualise the output of [Kleborate](https://github.com/katholt/Kleborate) - a genotyping tool for _Klebsiella pneumoniae_ and its related species complex.
 
 This wiki explains how to use Kleborate-viz and how to install a local version on your own computer. You can access the live version of Kleborate-viz [here](http://kleborate.erc.monash.edu/shiny/) 
