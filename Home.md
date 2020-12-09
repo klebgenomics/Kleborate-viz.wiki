@@ -15,7 +15,3 @@ Please get in touch via the GitHub [issues tracker](https://github.com/kelwyres/
 
 For more on our lab, including other software, see [http://holtlab.net](http://holtlab.net)
 
-
-## License
-
-[GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html)
