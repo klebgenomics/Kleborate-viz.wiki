@@ -6,7 +6,7 @@ This wiki explains how to use Kleborate-viz and how to install a local version o
  
 ## Citing Kleborate-viz
 
-If you use Kleborate-viz in your research please cite this preprint: [Lam, MMC. et al. Genomic surveillance framework and global population structure for Klebsiella pneumoniae. _bioRxiv_ (2020).](https://www.biorxiv.org/content/10.1101/2020.12.14.422303v2)  
+If you use Kleborate-viz in your research please cite this preprint: [Lam, MMC. et al. A genomic surveillance framework and genotyping tool for Klebsiella pneumoniae and its related species complex. _Nature Communications_ (2021).](https://www.nature.com/articles/s41467-021-24448-3)  
 
 
 ## Contact us
